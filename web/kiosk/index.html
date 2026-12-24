@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Zenedoboz</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main id="lists">
+      <h1>Listáim</h1>
+      <div id="playlists"></div>
+      <button id="mini" hidden>
+        <span>Most szól: <b id="mini-title"></b></span>
+        <span aria-hidden="true">›</span>
+      </button>
+    </main>
+
+    <main id="now" hidden>
+      <button id="back">‹ Listáim</button>
+      <img id="cover" alt="" hidden>
+      <div id="cover-empty" aria-hidden="true">♪</div>
+      <section>
+        <h1 id="title"></h1>
+        <p id="artist"></p>
+        <div id="controls">
+          <button id="previous" aria-label="Előző"><svg viewBox="0 0 24 24"><path d="M5 4h3v16H5zM20 4v16L9 12z"/></svg></button>
+          <button id="toggle" aria-label="Lejátszás"><svg viewBox="0 0 24 24"><path/></svg></button>
+          <button id="next" aria-label="Következő"><svg viewBox="0 0 24 24"><path d="M16 4h3v16h-3zM4 4l11 8L4 20z"/></svg></button>
+        </div>
+        <label>Hangerő <input id="volume" type="range" min="0" max="100"></label>
+        <fieldset id="list-end">
+          <legend>Lista végén</legend>
+          <label><input type="radio" name="list-end" value="stop"> megáll</label>
+          <label><input type="radio" name="list-end" value="similar"> hasonló zene</label>
+        </fieldset>
+      </section>
+    </main>
+
+    <div id="message" role="status" hidden></div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
